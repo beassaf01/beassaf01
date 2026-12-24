@@ -1,5 +1,3 @@
-<img align="left" src="./logo.svg" alt="Beassaf animated logo" width="180">
-
 # beassaf
 
 boring readme
